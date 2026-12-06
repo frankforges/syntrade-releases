@@ -1,0 +1,5 @@
+syntrade-update 1
+version 1.7.2
+dll Syntrade_v1.7.2.dll
+size 2050560
+sha256 6e859f278302fb3fe603af131c32b1314cb2f3d1f0bf81821c38d36294fe69c9
