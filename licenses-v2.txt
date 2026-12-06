@@ -1,0 +1,4 @@
+syntrade-licenses 2
+issued 2026-12-06T01:20:38Z
+min-version 1.7.2
+c4f53604c93eda52db8b081b8d9f7c5ad2bc8b08ce23a6a476fa4ddc442cf6fa
