@@ -1,0 +1,6 @@
+syntrade-update 2
+channel syntrade
+version 1.0.0
+dll Syntrade_v1.0.0.dll
+size 2023936
+sha256 97c02e18dff2e5ced3120a906bdbdf5856e114d9ccd1763ab18a1d6b98932478
